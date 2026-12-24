@@ -1,0 +1,7 @@
+FL2000 Stability 0.1.1 — 2026-12-24
+PASS: portable recovery and endpoint-selection tests (GCC -Wall -Wextra -Werror -pedantic).
+PASS: shell syntax, plist parse, Makefile dry-run.
+PASS: user-provided Mac build log shows local unit tests (49 checks, 0 failed), GPU tests, successful app build and signature verification.
+OBSERVED: USB 3 adapter exposes duplicate bulk endpoint 0x01 on interface 0 alt 1 and interface 1 alt 0. Interface 0 was rejected with LIBUSB_ERROR_NOT_FOUND (-5).
+USER REPORT: output appears to work after enabling preferStreamingInterface and reconnecting. Fresh USB metrics and actual interface selection are not yet confirmed.
+PENDING: sustained frame rate, image quality, CPU-load stability, sleep/wake and rollback validation.

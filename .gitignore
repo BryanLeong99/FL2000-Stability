@@ -1,0 +1,9 @@
+.DS_Store
+*.o
+*.dSYM/
+*.app/
+*.log
+source/tests/recovery_test
+source/tests/usb_layout_test
+source/tests/unit_test
+source/tools/gpucomp_test
